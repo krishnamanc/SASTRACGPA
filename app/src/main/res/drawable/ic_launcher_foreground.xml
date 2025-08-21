@@ -1,0 +1,32 @@
+<!-- res/drawable/ic_launcher_foreground.xml -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Calculator rectangle -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M28,20h52a6,6 0 0,1 6,6v56a6,6 0 0,1 -6,6h-52a6,6 0 0,1 -6,-6v-56a6,6 0 0,1 6,-6z" />
+
+    <!-- Calculator screen -->
+    <path
+        android:fillColor="#1976D2"
+        android:pathData="M34,26h40v16h-40z" />
+
+    <!-- Buttons -->
+    <path android:fillColor="#1976D2" android:pathData="M36,48h8v8h-8z" />
+    <path android:fillColor="#1976D2" android:pathData="M50,48h8v8h-8z" />
+    <path android:fillColor="#1976D2" android:pathData="M64,48h8v8h-8z" />
+
+    <path android:fillColor="#1976D2" android:pathData="M36,62h8v8h-8z" />
+    <path android:fillColor="#1976D2" android:pathData="M50,62h8v8h-8z" />
+    <path android:fillColor="#1976D2" android:pathData="M64,62h8v8h-8z" />
+
+    <!-- "sastraite" text (simplified placeholder rectangle,
+         ideally replace with pathData of actual text via SVG to Vector) -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M20,90h68v6h-68z" />
+</vector>

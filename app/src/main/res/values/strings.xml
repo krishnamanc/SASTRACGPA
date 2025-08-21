@@ -1,0 +1,31 @@
+<resources>
+    <string name="app_name">Sastraites calc</string>
+    <string name="cgpa_manager">CGPA Manager</string>
+    <string name="number_of_semesters">Number of Semesters Completed till now</string>
+    <string name="credits">Credits</string>
+    <string name="sgpa">SGPA</string>
+    <string name="save">Save</string>
+    <string name="enter_all_details">Enter all details</string>
+    <string name="saved">Saved</string>
+    <string name="target_sgpa">Target SGPA</string>
+    <string name="set_cgpa_first">Set CGPA First</string>
+    <string name="total_credits">Enter Total Credits</string>
+    <string name="target_cgpa_label">Target CGPA</string>
+    <string name="calculate">Calculate</string>
+    <string name="fill_required_details">Fill Required Details</string>
+    <string name="graph">Graph</string>
+    <string name="update_sems_first">Update Sems First</string>
+    <string name="welcome_title">Sastraite CGPA Calculator</string>
+    <string name="welcome_message">Welcome to CGPA Calculator for Sastraites, enter your all semester data in CGPA and track your CGPA</string>
+    <string name="go_now">Go Now</string>
+    <string name="sgpa_calculator">SGPA Calculator</string>
+    <string name="number_of_subjects">Number Of Subjects in current sem</string>
+    <string name="grade">Grade</string>
+    <string name="enter_valid_details">Enter Valid Details</string>
+    <string name="news_events">News events</string>
+    <string name="loading_content">Loading Content</string>
+    <string name="settings">Settings</string>
+    <string name="theme_selection">Theme Selection</string>
+    <string name="target_cgpa">Calculate Next Sem required SGPA</string>
+    <string name="next_semester_credits">Next Semester Credits</string>
+</resources>
